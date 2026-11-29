@@ -68,6 +68,7 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 * Get App - https://getapp.com/
 * Getworm - https://getworm.com/submit-startup
 * Gust - https://www.gust.com
+* Half Solo - https://halfsolo.com
 * Inc 42 - https://inc42.com/startup-submission/
 * Indie Hackers - https://www.indiehackers.com/
 * Killer Startups - https://killerstartups.com/submit-startup/

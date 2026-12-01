@@ -72,6 +72,7 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 * Indie Hackers - https://www.indiehackers.com/
 * Killer Startups - https://killerstartups.com/submit-startup/
 * Land-book - https://land-book.com/guidelines
+* Launch Llama - https://tools.launchllama.co/submit
 * Launched - https://launched.io/SubmitStartup
 * LaunchIgniter - https://launchigniter.com/submit
 * Launching Next - https://www.launchingnext.com/submit/

@@ -85,6 +85,7 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 * PreApps - https://www.preapps.com/
 * Product Hunt - https://www.producthunt.com/
 * SaaSHub - https://www.saashub.com/
+* SaaShelf - https://saashelf.com/
 * SaasRow - https://saasrow.com/
 * Saijo's Tools List - https://saijogeorge.com/best-marketing-tools/
 * Show HN - https://news.ycombinator.com/showhn.html

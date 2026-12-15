@@ -108,6 +108,7 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 * Startup Tracker - https://startuptracker.io/
 * StartupBlink - https://www.startupblink.com/
 * Startups Gallery - https://startups.gallery/
+* StartupsMap - https://startupsmap.co.in/
 * State of Tech - https://stateoftech.net/advertise?submit-an-app-for-review
 * Tabscape - https://www.tapscape.com/
 * Tech Map - https://thetechmap.com/

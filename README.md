@@ -109,6 +109,7 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 * StartupBlink - https://www.startupblink.com/
 * Startups Gallery - https://startups.gallery/
 * State of Tech - https://stateoftech.net/advertise?submit-an-app-for-review
+* Swapfire - https://swapfire.co/submit
 * Tabscape - https://www.tapscape.com/
 * Tech Map - https://thetechmap.com/
 * Tech Pluto - https://www.techpluto.com/submit-a-startup/

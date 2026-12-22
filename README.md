@@ -110,6 +110,7 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 * Startups Gallery - https://startups.gallery/
 * State of Tech - https://stateoftech.net/advertise?submit-an-app-for-review
 * Tabscape - https://www.tapscape.com/
+* Tailkits - https://tailkits.com/submit/
 * Tech Map - https://thetechmap.com/
 * Tech Pluto - https://www.techpluto.com/submit-a-startup/
 * Tiny Launch - https://www.tinylaunch.com

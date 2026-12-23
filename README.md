@@ -77,6 +77,7 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 * Launching Next - https://www.launchingnext.com/submit/
 * Loop - https://app.loopinput.com/
 * MakeUseOf - https://www.makeuseof.com/about/
+* MCSets - https://mcsets.com/submit/ (DR 62 Game & Creator Infrastructure Directory, free/paid)
 * Micro SaaS Examples - https://www.microsaasexamples.com/
 * Netted - https://www.netted.net/contact-us/
 * Next Big What - https://nextbigwhat.com/

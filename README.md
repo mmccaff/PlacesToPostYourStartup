@@ -87,6 +87,7 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 * SaaSHub - https://www.saashub.com/
 * SaasRow - https://saasrow.com/
 * Saijo's Tools List - https://saijogeorge.com/best-marketing-tools/
+* ScratchDB - https://scratchdb.com/submit/
 * Show HN - https://news.ycombinator.com/showhn.html
 * Side Projectors - https://www.sideprojectors.com
 * Simple Lister - https://simplelister.com/

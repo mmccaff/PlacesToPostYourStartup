@@ -27,6 +27,7 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 * /r/RoastMyStartup - https://www.reddit.com/r/roastmystartup
 * /r/SaaS - https://www.reddit.com/r/SaaS/
 * /r/shamelessplug - https://www.reddit.com/r/shamelessplug/
+* /r/ShowMeYourSaaS - https://www.reddit.com/r/ShowMeYourSaaS/
 * /r/SideProject - https://reddit.com/r/sideproject
 * /r/SmallBusiness - https://www.reddit.com/r/smallbusiness/
 * /r/Startups - https://reddit.com/r/startups

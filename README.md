@@ -126,5 +126,6 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 [![CC0](https://i.creativecommons.org/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, [Matt McCaffrey](https://www.mattmccaffrey.com/) has waived all copyright and related or neighboring rights to this work.
+* Zindua - https://zinduahub.ke
 
 [Back to Top](#places-to-post-your-startup)

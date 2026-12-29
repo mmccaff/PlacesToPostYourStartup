@@ -121,6 +121,8 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 
 [Back to Top](#places-to-post-your-startup)
 
+- [RankInPublic](https://rankinpublic.xyz) - Free SaaS & startup launch directory (DR 55) with instant web, zero-auth REST API, and MCP submission.
+
 ## License
 
 [![CC0](https://i.creativecommons.org/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)

@@ -37,6 +37,7 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 # Websites
 
 * 10words - https://10words.io
+* Agent Index - https://aiagentindex.com/get-listed/
 * AI Collection - https://www.thataicollection.com/
 * All My Faves - https://www.allmyfaves.com/
 * All Startups - https://www.allstartups.info/Startups/Submit
@@ -70,11 +71,13 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 * Gust - https://www.gust.com
 * Inc 42 - https://inc42.com/startup-submission/
 * Indie Hackers - https://www.indiehackers.com/
+* itjustclicked - https://itjustclicked.com/get-listed
 * Killer Startups - https://killerstartups.com/submit-startup/
 * Land-book - https://land-book.com/guidelines
 * Launched - https://launched.io/SubmitStartup
 * LaunchIgniter - https://launchigniter.com/submit
 * Launching Next - https://www.launchingnext.com/submit/
+* Lister - https://www.lister.ai/companies
 * Loop - https://app.loopinput.com/
 * MakeUseOf - https://www.makeuseof.com/about/
 * Micro SaaS Examples - https://www.microsaasexamples.com/

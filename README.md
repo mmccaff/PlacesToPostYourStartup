@@ -40,6 +40,7 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 * AI Collection - https://www.thataicollection.com/
 * All My Faves - https://www.allmyfaves.com/
 * All Startups - https://www.allstartups.info/Startups/Submit
+* AffiliList (for startups with affiliate programs) - https://www.affililist.com/submit
 * All Top Startups - https://alltopstartups.com/submit-startup/
 * Alternative To - https://alternativeto.net/
 * Alternative.me - https://alternative.me/
